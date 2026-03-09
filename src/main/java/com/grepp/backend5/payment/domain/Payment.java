@@ -32,7 +32,7 @@ public class Payment {
     private String method;
 
     @Enumerated(EnumType.STRING)
-    @Column(nullable = false, length = 20)
+    @Column(nullable = false, length = 50)
     private PaymentStatus status;
 
     @Column(name = "requested_at")
